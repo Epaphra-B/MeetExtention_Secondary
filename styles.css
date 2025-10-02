@@ -1,0 +1,86 @@
+#draggable-widget {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  background-color: #ffffff;
+  border: 1px solid #dbdbdb;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  z-index: 9999;
+  font-family: Arial, sans-serif;
+  color: #333;
+  min-width: 220px;
+  user-select: none; /* Prevents text selection while dragging */
+}
+
+#widget-header {
+  padding: 10px;
+  cursor: move; /* Indicates this area is draggable */
+  background-color: #f7f7f7;
+  border-bottom: 1px solid #dbdbdb;
+  border-radius: 8px 8px 0 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#widget-title {
+  font-weight: bold;
+}
+
+#minimize-btn {
+  cursor: pointer;
+  border: none;
+  background: #e0e0e0;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  line-height: 1;
+}
+
+#minimize-btn:hover {
+  background: #d0d0d0;
+}
+
+#widget-body {
+  padding: 15px;
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+/* Style for when the widget is minimized */
+#draggable-widget.minimized #widget-body {
+  display: none;
+}
+
+.widget-btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.2s;
+}
+
+#start-btn {
+  background-color: #28a745;
+  color: white;
+}
+
+#start-btn:hover {
+  background-color: #218838;
+}
+
+#stop-btn {
+  background-color: #dc3545;
+  color: white;
+}
+
+#stop-btn:hover {
+  background-color: #c82333;
+}
